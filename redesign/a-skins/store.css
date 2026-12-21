@@ -78,7 +78,8 @@ a { color: var(--accent); }
 .menu-list a.active .year, .menu-list a.active .no { color: var(--section-fg); }
 
 /* ---- 見出し ---- */
-.page { max-width: 1120px; }
+/* 広い画面で右側だけが空かないよう、中身は残りの幅の真ん中に置く */
+.page { max-width: 1120px; margin-inline: auto; }
 .page-head { margin-bottom: 26px; }
 .page-head .label { color: var(--section-fg); }
 .page-head h1 { font-size: clamp(28px, 3.2vw, 38px); font-weight: 800; line-height: 1.25; }
